@@ -6,4 +6,4 @@ Work is still in progress
 
 
 # Video
-[Demo](https://youtu.be/eCvaADztfs8)
+[![DEMO](https://github.com/user-attachments/assets/ba2194af-5da3-4a33-a54c-e0af3383e2ff)](https://youtu.be/6P-i921jloI "DEMO")
